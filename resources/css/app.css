@@ -1,0 +1,110 @@
+@import 'tailwindcss';
+@import './site.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-display: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+    /* Light neutral surfaces — member dashboard & transactions */
+    --color-night-950: #f4f6fa;
+    --color-night-900: #ffffff;
+    --color-night-850: #f8fafc;
+    --color-night-800: #eef2f7;
+    --color-night-700: #e2e8f0;
+    --color-line: #e2e8f0;
+
+    /* Brand accent — resolves the legacy "gold" scale onto fintech blue */
+    --color-gold-300: #93c5fd;
+    --color-gold-400: #2563eb;
+    --color-gold-500: #1d4ed8;
+    --color-gold-600: #1e40af;
+    --color-gold-ink: #ffffff;
+
+    /* Ink scale (text) — deep navy, never pure black */
+    --color-ivory: #0f1b33;
+    --color-mist-300: #45536e;
+    --color-mist-500: #64748b;
+
+    /* Status hues */
+    --color-emerald-300: #047857;
+    --color-emerald-400: #059669;
+    --color-red-300: #b91c1c;
+    --color-red-400: #dc2626;
+    --color-amber-300: #b45309;
+    --color-amber-400: #d97706;
+    --color-sky-300: #0369a1;
+    --color-sky-400: #0284c7;
+
+    /* Coal — deep navy plates (hero, CTA, footer, app mockup) */
+    --color-coal-950: #0a1b3d;
+    --color-coal-900: #10275a;
+    --color-coal-800: #16336b;
+    --color-coal-700: #1f478f;
+    --color-coal-line: #2c559e;
+    --color-coal-ivory: #e9eef9;
+    --color-coal-mist: #9db0d4;
+    --color-coal-gold: #7db4ff;
+    --color-coal-pos: #34d399;
+    --color-coal-neg: #fca5a5;
+}
+
+:root {
+    color-scheme: light;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-gold-400);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+::selection {
+    background: color-mix(in srgb, var(--color-gold-400) 25%, transparent);
+    color: var(--color-ivory);
+}
+
+input,
+textarea,
+select {
+    caret-color: var(--color-gold-400);
+    accent-color: var(--color-gold-400);
+}
+
+a {
+    text-underline-offset: 0.18em;
+}
+
+table,
+.num,
+output,
+data {
+    font-variant-numeric: tabular-nums lining-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
