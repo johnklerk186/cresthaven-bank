@@ -32,53 +32,6 @@
                 <a href="#accounts" class="btn btn-ghost">{{ __('Explore Accounts') }}</a>
             </div>
         </div>
-
-        <div class="hero-visual" aria-hidden="true">
-            <div class="hero-chip hero-chip-1"><span class="hero-chip-dot"></span> {{ __('Deposit request approved') }}</div>
-            <div class="hero-card hero-card-main">
-                <div class="hero-card-label">{{ __('Total balance') }}</div>
-                <div class="hero-card-amount">{{ money(24580.50) }}</div>
-                <span class="hero-card-delta"><i class="fas fa-arrow-trend-up" style="font-size:0.7rem;"></i> +2.4% {{ __('this month') }}</span>
-                <svg class="hero-spark" viewBox="0 0 320 84" preserveAspectRatio="none" fill="none">
-                    <defs>
-                        <linearGradient id="heroSparkFill" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stop-color="#e8c96e" stop-opacity="0.35"/>
-                            <stop offset="100%" stop-color="#e8c96e" stop-opacity="0"/>
-                        </linearGradient>
-                        <linearGradient id="heroSparkLine" x1="0" y1="0" x2="1" y2="0">
-                            <stop offset="0%" stop-color="#7db4ff"/>
-                            <stop offset="100%" stop-color="#e8c96e"/>
-                        </linearGradient>
-                    </defs>
-                    <path d="M0 62 C30 58 45 66 70 52 C95 38 110 46 135 36 C160 26 180 34 205 24 C230 14 250 22 275 12 C295 5 310 10 320 6 L320 84 L0 84 Z" fill="url(#heroSparkFill)"/>
-                    <path d="M0 62 C30 58 45 66 70 52 C95 38 110 46 135 36 C160 26 180 34 205 24 C230 14 250 22 275 12 C295 5 310 10 320 6" stroke="url(#heroSparkLine)" stroke-width="2.5" stroke-linecap="round"/>
-                </svg>
-                <div>
-                    <div class="hero-tx-row">
-                        <div>
-                            <div class="hero-tx-name">{{ __('Salary Credit') }}</div>
-                            <div class="hero-tx-sub">{{ __('Today · 09:42') }}</div>
-                        </div>
-                        <div class="hero-tx-amt" style="color:#6ee7b7;">+{{ money(4200) }}</div>
-                    </div>
-                    <div class="hero-tx-row">
-                        <div>
-                            <div class="hero-tx-name">{{ __('Fund Dividend') }}</div>
-                            <div class="hero-tx-sub">{{ __('Yesterday') }}</div>
-                        </div>
-                        <div class="hero-tx-amt" style="color:#6ee7b7;">+{{ money(312.75) }}</div>
-                    </div>
-                    <div class="hero-tx-row">
-                        <div>
-                            <div class="hero-tx-name">{{ __('Card Purchase') }}</div>
-                            <div class="hero-tx-sub">{{ __('Yesterday') }}</div>
-                        </div>
-                        <div class="hero-tx-amt" style="color:#fca5a5;">−{{ money(64.99) }}</div>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-chip hero-chip-2"><i class="fas fa-bolt"></i> {{ __('PIX transfer · instant') }}</div>
-        </div>
         </div>
     </div>
 
