@@ -37,7 +37,7 @@
     @endif
 
     {{-- Balance hero card --}}
-    <div class="relative mb-8 overflow-hidden rounded-3xl bg-gradient-to-br from-coal-800 via-coal-900 to-coal-950 p-8 text-white shadow-xl shadow-navy-900/20 sm:p-10">
+    <div class="relative mb-8 overflow-hidden rounded-3xl bg-gradient-to-br from-coal-800 via-coal-900 to-coal-950 p-6 text-white shadow-xl shadow-navy-900/20 sm:p-8">
         <div class="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-gold-400/15 blur-3xl"></div>
         <div class="pointer-events-none absolute -bottom-24 -left-16 h-56 w-56 rounded-full bg-emerald-400/10 blur-3xl"></div>
         <div class="relative">
@@ -81,17 +81,17 @@
 
     {{-- Summary cards --}}
     <div class="mb-8 grid gap-4 sm:grid-cols-3">
-        <div class="rounded-2xl border border-line/70 bg-night-850/80 p-5">
+        <div class="rounded-2xl border border-line/70 bg-night-850/80 p-4">
             <div class="text-xs font-semibold tracking-wider text-mist-500 uppercase">{{ __('Total Deposited') }}</div>
             <div class="mt-2 break-words text-2xl font-extrabold text-emerald-400">{{ money($stats['total_deposited']) }}</div>
             <div class="mt-1 text-xs text-mist-500">{{ __('Completed deposits') }}</div>
         </div>
-        <div class="rounded-2xl border border-line/70 bg-night-850/80 p-5">
+        <div class="rounded-2xl border border-line/70 bg-night-850/80 p-4">
             <div class="text-xs font-semibold tracking-wider text-mist-500 uppercase">{{ __('Total Withdrawn') }}</div>
             <div class="mt-2 break-words text-2xl font-extrabold text-red-400">{{ money($stats['total_withdrawn']) }}</div>
             <div class="mt-1 text-xs text-mist-500">{{ __('Completed withdrawals') }}</div>
         </div>
-        <div class="rounded-2xl border border-line/70 bg-night-850/80 p-5">
+        <div class="rounded-2xl border border-line/70 bg-night-850/80 p-4">
             <div class="text-xs font-semibold tracking-wider text-mist-500 uppercase">{{ __('Pending Requests') }}</div>
             <div class="mt-2 text-2xl font-extrabold text-amber-400">{{ $stats['pending_count'] }}</div>
             <div class="mt-1 text-xs text-mist-500">{{ __('Awaiting admin review') }}</div>
